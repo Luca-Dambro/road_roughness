@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "Road Roughness Mapper",
+  "short_name": "Road Roughness",
+  "description": "Registra e visualizza la rugosità delle strade percorse usando i sensori dell’iPhone.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F6F9",
+  "theme_color": "#F4F6F9",
+  "categories": ["navigation", "utilities"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
